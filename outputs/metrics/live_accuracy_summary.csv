@@ -1,2 +1,2 @@
 TotalPredictions,CompletedMatches,PendingMatches,CorrectResultPredictions,ResultAccuracy,CorrectOverUnderPredictions,OverUnderAccuracy,GoalMAE
-20,14,6,7,0.5,9,0.6428571428571429,1.29047619047619
+30,20,10,9,0.45,12,0.6,1.2533333333333334
